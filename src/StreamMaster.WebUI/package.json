@@ -31,7 +31,7 @@
 		"redux-persist": "^6.0.0",
 		"shaka-player": "^4.14.2",
 		"use-debounce": "^10.0.4",
-		"uuid": "^11.1.0"
+		"uuid": "^14.0.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
